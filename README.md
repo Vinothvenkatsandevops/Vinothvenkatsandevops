@@ -24,6 +24,7 @@ I'm a motivated career-changer with a health systems background now pursuing Clo
  
 **MPH in Health System Management** | SRIHER, May 2025 | GPA: 9.0
 
+
 **B.Sc. (Hons) in Allied Health Services – Orthopaedic Technology** | SRIHER, 2022 | GPA: 7.2
  
 ---
@@ -103,17 +104,23 @@ Terraform configurations for AWS and Azure resources.
 - Terraform — Infrastructure as Code
 - Python & SQL
 - CCNA networking fundamentals
+
 ---
+
 **Certifications (Target)**
 - AWS Cloud Practitioner (preparing)
 - Azure Fundamentals (preparing)
 - CCNA (foundation knowledge building)
+
 ---
+
 **Analytical & Data Skills**
 - Statistical analysis (R, SPSS, STATA)
 - Data visualization and reporting
 - SQL for data querying
+
 ----
+
 **Languages**
 - English, Tamil, Telugu 
 ---
