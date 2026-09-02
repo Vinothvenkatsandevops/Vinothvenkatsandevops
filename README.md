@@ -23,6 +23,7 @@ I'm a motivated career-changer with a health systems background now pursuing Clo
 ## 🎓 Education & Background
  
 **MPH in Health System Management** | SRIHER, May 2025 | GPA: 9.0
+
 **B.Sc. (Hons) in Allied Health Services – Orthopaedic Technology** | SRIHER, 2022 | GPA: 7.2
  
 ---
@@ -56,7 +57,7 @@ I'm a motivated career-changer with a health systems background now pursuing Clo
  
 **Health Systems & Insurance**
 - Graduate Trainee, HDFC Life (8 months) — Insurance operations and processes
-- Research Internships, ICMR-NIRT(Apr 2025 - Jun 2025 & NHM Tamil Nadu (Sep 2025 – Mar 2026) — Health systems and epidemiological research
+- Research Internships, ICMR-NIRT(Apr 2025 - Jun 2025) & NHM Tamil Nadu (Sep 2025 – Mar 2026) — Health systems and epidemiological research
 **Current Training**
 - **Cloud Computing & DevOps Training** | Besant Technologies, BTM Layout, Bangalore
   - Hands-on AWS labs and cloud architecture
@@ -102,14 +103,17 @@ Terraform configurations for AWS and Azure resources.
 - Terraform — Infrastructure as Code
 - Python & SQL
 - CCNA networking fundamentals
+---
 **Certifications (Target)**
 - AWS Cloud Practitioner (preparing)
 - Azure Fundamentals (preparing)
 - CCNA (foundation knowledge building)
+---
 **Analytical & Data Skills**
 - Statistical analysis (R, SPSS, STATA)
 - Data visualization and reporting
 - SQL for data querying
+----
 **Languages**
 - English, Tamil, Telugu 
 ---
