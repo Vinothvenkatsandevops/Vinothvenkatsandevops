@@ -2,7 +2,7 @@
  
 **Cloud & DevOps Trainee | Health Systems Professional** · Bengaluru (Training) & Chennai (Home), India
  
-> Learning Cloud Computing & DevOps · Building hands-on AWS & Azure skills · Pursuing a DevOps/Cloud Engineer role by Jan 2027
+> Learning Cloud Computing & DevOps · Building hands-on AWS & Azure skills · Pursuing a DevOps/Cloud Engineer role
  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
@@ -16,7 +16,7 @@
  
 ## 🚀 About me
  
-I'm a motivated career-changer with a health systems background now pursuing Cloud Computing and DevOps. Currently undergoing intensive training at **Besant Technologies, BTM Layout, Bangalore** to master AWS, Azure, Terraform, and DevOps practices. I combine strong analytical skills from my health systems experience with new technical expertise to transition into a DevOps/Cloud Engineering role by January 2027.
+I'm a motivated career-changer with a health systems background now pursuing Cloud Computing and DevOps. Currently undergoing intensive training at **Besant Technologies, BTM Layout, Bangalore** to master AWS, Azure, Terraform, and DevOps practices. I combine strong analytical skills from my health systems experience with new technical expertise to transition into a DevOps/Cloud Engineering role.
  
 ---
  
@@ -56,7 +56,7 @@ I'm a motivated career-changer with a health systems background now pursuing Clo
  
 **Health Systems & Insurance**
 - Graduate Trainee, HDFC Life (8 months) — Insurance operations and processes
-- Research Internships, ICMR-NIRT & NHM Tamil Nadu (Sep 2025 – Mar 2026) — Health systems and epidemiological research
+- Research Internships, ICMR-NIRT(Apr 2025 - Jun 2025 & NHM Tamil Nadu (Sep 2025 – Mar 2026) — Health systems and epidemiological research
 **Current Training**
 - **Cloud Computing & DevOps Training** | Besant Technologies, BTM Layout, Bangalore
   - Hands-on AWS labs and cloud architecture
@@ -95,7 +95,7 @@ Terraform configurations for AWS and Azure resources.
  
 ## 🏆 Skills & Learning Path
  
-**Technical Skills (In Progress)**
+**Technical Skills**
 - AWS fundamentals (EC2, RDS, networking)
 - Azure basics
 - Linux (RHEL) — system administration, user management, shell scripting
