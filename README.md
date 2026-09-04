@@ -77,7 +77,9 @@ I'm a motivated career-changer with a health systems background now pursuing Clo
 - Networking concepts and CCNA fundamentals
 - Infrastructure as Code with Terraform
 - DevOps practices and automation basics
+  
 **🎯 Career Goal:** 
+
 - **Target Role:** DevOps Engineer / Cloud Engineer (Fresher)
 ---
  
