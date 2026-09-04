@@ -57,9 +57,11 @@ I'm a motivated career-changer with a health systems background now pursuing Clo
 ## 💼 Professional Background
  
 **Health Systems & Insurance**
-- Graduate Trainee, HDFC Life (8 months) — Insurance operations and processes
+- Graduate Trainee, HDFC Life (8 months) — Underwriting
 - Research Internships, ICMR-NIRT(Apr 2025 - Jun 2025) & NHM Tamil Nadu (Sep 2025 – Mar 2026) — Health systems and epidemiological research
+
 **Current Training**
+
 - **Cloud Computing & DevOps Training** | Besant Technologies, BTM Layout, Bangalore
   - Hands-on AWS labs and cloud architecture
   - Linux administration (RHEL) and networking fundamentals
