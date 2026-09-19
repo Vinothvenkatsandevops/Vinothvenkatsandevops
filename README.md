@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vinoth
  
-**Cloud & DevOps Trainee | Health Systems Professional** · Bengaluru (Training) & Chennai (Home), India
+**Cloud & DevOps Fresher | Health Systems Professional** · Bengaluru (Training) & Chennai (Home), India
  
 > Learning Cloud Computing & DevOps · Building hands-on AWS & Azure skills · Pursuing a DevOps/Cloud Engineer role
  
